@@ -1,0 +1,12 @@
+[
+    {
+        "name": "maths",
+        "credits": 23,
+        "grade": "B+"
+    },
+    {
+        "name": "english",
+        "credits": 22,
+        "grade": "A+"
+    }
+]
